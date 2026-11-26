@@ -1,0 +1,23 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets - never commit API keys
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Business data and generated files stay on the computer that runs the CRM
+car_sales_data.xlsx
+car_sales_data_backup_*.xlsx
+~$*.xlsx
+marketing_output/
+static/cars/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+.claude/
